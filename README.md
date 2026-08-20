@@ -41,7 +41,7 @@ Meu objetivo é continuar evoluindo como desenvolvedor, construir projetos cada 
 ---
 ## 🤖 Estatisticas
 
-<div align="center">
+<div align="left">
   <img 
     height="180em"
     src="https://github-stats-extended.vercel.app/api?username=lukka04&show_icons=true&theme=tokyonight&locale=pt-br"
